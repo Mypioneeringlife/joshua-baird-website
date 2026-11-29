@@ -1,5 +1,5 @@
 window.LIVE_CONTENT = {
-  "updatedAt": "2026-11-29T08:43:23.516Z",
+  "updatedAt": "2026-11-29T17:47:18.918Z",
   "youtube": {
     "mypioneeringlife": {
       "channelId": "UC7CvHpvS7zA_7A03rMhh_3w",
@@ -25,15 +25,15 @@ window.LIVE_CONTENT = {
     }
   },
   "blog": {
-    "url": "https://mypioneeringlife1.wordpress.com/",
-    "title": "My Pioneering Life",
-    "image": "https://mypioneeringlife1.wordpress.com/wp-content/uploads/2025/11/cropped-transparent.png?w=200",
-    "latestTitle": "My Pioneering Life"
+    "url": "https://mypioneeringlife.com/",
+    "title": "429 Too Many Requests",
+    "image": "",
+    "latestTitle": "429 Too Many Requests"
   },
   "substack": {
     "url": "https://substack.com/@mypioneeringlife",
-    "title": "Just a moment...",
-    "image": "",
-    "latestTitle": "Just a moment..."
+    "title": "Joshua Baird | Substack",
+    "image": "https://substackcdn.com/image/fetch/$s_!Hpjw!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fsubstack.com%2Fapi%2Fv1%2Fprofile%2Fassets%2F496019061%2Flight%3FaspectRatio%3Dlink%26version%3D1",
+    "latestTitle": "Joshua Baird | Substack"
   }
 };
