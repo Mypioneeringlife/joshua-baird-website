@@ -1,5 +1,5 @@
 window.LIVE_CONTENT = {
-  "updatedAt": "2026-12-03T11:30:48.600Z",
+  "updatedAt": "2026-12-04T07:53:16.466Z",
   "youtube": {
     "mypioneeringlife": {
       "channelId": "UC7CvHpvS7zA_7A03rMhh_3w",
@@ -16,11 +16,11 @@ window.LIVE_CONTENT = {
       "channelId": "UCCpOshmq6EogShwWHEjqXoA",
       "channelUrl": "https://www.youtube.com/@TheCorruptedChronicle",
       "latest": {
-        "videoId": "HutQP5T3KHo",
-        "title": "What Happens When an Immortal Never Grows Up? | Highlander",
-        "publishedAt": "2026-11-25T23:00:00+00:00",
-        "url": "https://www.youtube.com/watch?v=HutQP5T3KHo",
-        "thumbnail": "https://i.ytimg.com/vi/HutQP5T3KHo/maxresdefault.jpg"
+        "videoId": "3tbCNrtK4fA",
+        "title": "How Far Can the Highlander Reboot Go Before It Changes Too Much?",
+        "publishedAt": "2026-12-03T23:00:11+00:00",
+        "url": "https://www.youtube.com/watch?v=3tbCNrtK4fA",
+        "thumbnail": "https://i.ytimg.com/vi/3tbCNrtK4fA/maxresdefault.jpg"
       }
     }
   },
