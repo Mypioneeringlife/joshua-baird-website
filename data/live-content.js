@@ -1,5 +1,5 @@
 window.LIVE_CONTENT = {
-  "updatedAt": "2026-12-06T03:56:55.867Z",
+  "updatedAt": "2026-12-06T13:25:57.656Z",
   "youtube": {
     "mypioneeringlife": {
       "channelId": "UC7CvHpvS7zA_7A03rMhh_3w",
@@ -17,7 +17,7 @@ window.LIVE_CONTENT = {
       "channelUrl": "https://www.youtube.com/@TheCorruptedChronicle",
       "latest": {
         "videoId": "3tbCNrtK4fA",
-        "title": "How Far Can the Highlander Reboot Go Before It Changes Too Much?",
+        "title": "Henry Cavill's Highlander Has a Bigger Problem Than Sword Fights",
         "publishedAt": "2026-12-03T23:00:11+00:00",
         "url": "https://www.youtube.com/watch?v=3tbCNrtK4fA",
         "thumbnail": "https://i.ytimg.com/vi/3tbCNrtK4fA/maxresdefault.jpg"

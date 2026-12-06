@@ -1,5 +1,5 @@
 window.PROJECT_CONTENT = {
-  "updatedAt": "2026-12-06T03:56:55.866Z",
+  "updatedAt": "2026-12-06T13:25:57.655Z",
   "projects": {
     "mypioneeringlife": {
       "name": "My Pioneering Life",
@@ -102,7 +102,7 @@ window.PROJECT_CONTENT = {
       "videos": [
         {
           "videoId": "3tbCNrtK4fA",
-          "title": "How Far Can the Highlander Reboot Go Before It Changes Too Much?",
+          "title": "Henry Cavill's Highlander Has a Bigger Problem Than Sword Fights",
           "publishedAt": "2026-12-03T23:00:11+00:00",
           "thumbnail": "https://i4.ytimg.com/vi/3tbCNrtK4fA/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=3tbCNrtK4fA",
