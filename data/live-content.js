@@ -1,5 +1,5 @@
 window.LIVE_CONTENT = {
-  "updatedAt": "2026-12-08T16:40:25.008Z",
+  "updatedAt": "2026-12-09T02:35:12.616Z",
   "youtube": {
     "mypioneeringlife": {
       "channelId": "UC7CvHpvS7zA_7A03rMhh_3w",
@@ -25,10 +25,10 @@ window.LIVE_CONTENT = {
     }
   },
   "blog": {
-    "url": "https://mypioneeringlife.com/",
-    "title": "429 Too Many Requests",
-    "image": "",
-    "latestTitle": "429 Too Many Requests"
+    "url": "https://mypioneeringlife1.wordpress.com/",
+    "title": "My Pioneering Life",
+    "image": "https://mypioneeringlife1.wordpress.com/wp-content/uploads/2025/11/cropped-transparent.png?w=200",
+    "latestTitle": "My Pioneering Life"
   },
   "substack": {
     "url": "https://substack.com/@mypioneeringlife",
