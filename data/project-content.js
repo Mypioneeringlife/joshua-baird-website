@@ -1,5 +1,5 @@
 window.PROJECT_CONTENT = {
-  "updatedAt": "2026-12-09T16:36:01.084Z",
+  "updatedAt": "2026-12-10T06:50:48.500Z",
   "projects": {
     "mypioneeringlife": {
       "name": "My Pioneering Life",
@@ -101,6 +101,14 @@ window.PROJECT_CONTENT = {
       ],
       "videos": [
         {
+          "videoId": "bmqLxHfDnio",
+          "title": "Who Wants to Wait Forever? | Highlander Reboot Release Update",
+          "publishedAt": "2026-12-10T02:47:12+00:00",
+          "thumbnail": "https://i3.ytimg.com/vi/bmqLxHfDnio/hqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=bmqLxHfDnio",
+          "description": "Looks like we're going to have to wait a little longer for Highlander.\n\nAmazon MGM Studios reportedly included the Highlander reboot starring Henry Cavill in its 2028 Italian theatrical release slate. Highlander Worldwide suggests an early 2028 release is likely, although an exact release date has yet to be announced.\n\nWatch my Highlander reboot series through the related video linked to this Short.\n\nSources / footage referenced:\n\n- Polygon: https://www.polygon.com/highlander-reboot-henry-cavill-release-2028/\n- Highlander Worldwide: https://highlanderworldwide.com/2026/12/08/reboot-release-now-likely-aiming-for-early-2028/\n\nRights notice: Highlander, its characters, footage, music, trademarks, and related intellectual property belong to their respective copyright and trademark owners. The Corrupted Chronicle is an independent, fan-made commentary channel and is not affiliated with or endorsed by the franchise's rights holders. Excerpts appearing in this video are presented for criticism, commentary, analysis, research, and discussion.\n\n#Highlander #HenryCavill #TheCorruptedChronicle"
+        },
+        {
           "videoId": "3tbCNrtK4fA",
           "title": "Henry Cavill's Highlander Has a Bigger Problem Than Sword Fights",
           "publishedAt": "2026-12-03T23:00:11+00:00",
@@ -139,14 +147,6 @@ window.PROJECT_CONTENT = {
           "thumbnail": "https://i1.ytimg.com/vi/t6J_5Ks3ASY/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=t6J_5Ks3ASY",
           "description": "In Highlander: Endgame, Duncan MacLeod faces Jin Ke, played by Donnie Yen, in a fight that reveals something important about the Immortals' code of honor.\n\nWhen Duncan gains the advantage, he makes a decision that could cost him his head.\n\nIt's a moment that raises a question about the entire Game: Is honor found in the weapon, the rules, or the person holding the sword?\n\nExplore the full story in Why Do Immortals Still Use Swords? on The Corrupted Chronicle.\n\n#Highlander #DuncanMacLeod #DonnieYen #HighlanderEndgame #Shorts"
-        },
-        {
-          "videoId": "rgNuan7D3Ok",
-          "title": "Why Would Highlander Immortals Agree to This?",
-          "publishedAt": "2026-11-06T02:00:08+00:00",
-          "thumbnail": "https://i3.ytimg.com/vi/rgNuan7D3Ok/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=rgNuan7D3Ok",
-          "description": "In Highlander, immortals can spend centuries mastering the sword. But what happens when a newly awakened immortal has to face someone who's been fighting for 600 years?\n\nThe Game supposedly values honor, tradition, and skill. Yet those traditions give experienced immortals an enormous advantage.\n\nIs an honorable duel really honorable when one fighter never stood a chance?\n\nWatch the full investigation on The Corrupted Chronicle: Why Do Immortals Still Use Swords?\n\n#Highlander #DuncanMacLeod #TheGame #HighlanderTheSeries #Shorts"
         }
       ]
     },
