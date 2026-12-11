@@ -1,5 +1,5 @@
 window.PROJECT_CONTENT = {
-  "updatedAt": "2026-12-10T06:50:48.500Z",
+  "updatedAt": "2026-12-11T00:06:46.356Z",
   "projects": {
     "mypioneeringlife": {
       "name": "My Pioneering Life",
@@ -101,6 +101,14 @@ window.PROJECT_CONTENT = {
       ],
       "videos": [
         {
+          "videoId": "eM_s7Pcy6Sc",
+          "title": "Why Hugh Fitzcairn Treated Immortality Like an Adventure",
+          "publishedAt": "2026-12-10T23:00:19+00:00",
+          "thumbnail": "https://i2.ytimg.com/vi/eM_s7Pcy6Sc/hqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=eM_s7Pcy6Sc",
+          "description": "Hugh Fitzcairn is an Immortal who never seemed especially interested in acting like one. While Duncan MacLeod wrestled with the Game, Fitz pursued friendship, romance, mischief, and the pleasure of being alive.\n\nBut there was more to Fitz than a good joke, and his place in Duncan's life matters.\n\nThis episode explores the life, adventures, and legacy of Hugh Fitzcairn in *Highlander: The Series*.\n\n**ART AND HISTORICAL OBJECTS FEATURED**\n\nMost of the artworks below are held by the Art Institute of Chicago. These links allow you to explore their collection records. Individual works may not always be physically on display.\n\n**00:46 — A Young Man Caressing the Young Hostess**\nCornelis Pietersz. Bega, c. 1650\nhttps://www.artic.edu/artworks/66\n\n**04:09 — Merrymakers in an Inn**\nAdriaen van Ostade, 1674\nhttps://www.artic.edu/artworks/117476\n\n**04:21 — The Battle around the Shield and Lance**\nGiovanni Jacopo Caraglio, after Raphael, c. 1527\nhttps://www.artic.edu/artworks/30\n\n**04:26 — Man's Cap**\nUnidentified English maker, 1575–1600\nhttps://www.artic.edu/artworks/20296\n\n**06:37 — St Edward's Crown, Orb and Sceptres**\nCoronation regalia commissioned from Robert Vyner, 1661.\nView the Crown Jewels at the Tower of London:\nhttps://www.hrp.org.uk/tower-of-london/whats-on/the-crown-jewels/\n\n**12:40 — Water Lily Pond**\nClaude Monet, 1900\nhttps://www.artic.edu/artworks/87088\n\n**12:43 — Landscape with Tournament and Hunters**\nJan van Scorel, 1519–1520\nhttps://www.artic.edu/artworks/110527\n\n**13:00 — Venice, Palazzo Dario**\nClaude Monet, 1908\nhttps://www.artic.edu/artworks/14630\n\n**15:07 — Still Life**\nPieter Claesz, c. 1625\nhttps://www.artic.edu/artworks/21682\n\n**15:40 — The Terrace**\nUnidentified Dutch artist, c. 1660\nhttps://www.artic.edu/artworks/62460\n\n**IMAGE ATTRIBUTION**\n\n“Scone Palace; replica of the Stone of Scone” — photograph © Michael Garlick / Geograph Britain and Ireland, licensed CC BY-SA 2.0. Image resized and captioned; adapted image card under CC BY-SA 2.0.\n\nOriginal:\nhttps://www.geograph.org.uk/photo/4286393\n\nLicense:\nhttps://creativecommons.org/licenses/by-sa/2.0/\n\n*Highlander: The Series* imagery is included for commentary and analysis. Rights to the series remain with their respective owners.\n\n#Highlander #HughFitzcairn #TheCorruptedChronicle"
+        },
+        {
           "videoId": "bmqLxHfDnio",
           "title": "Who Wants to Wait Forever? | Highlander Reboot Release Update",
           "publishedAt": "2026-12-10T02:47:12+00:00",
@@ -139,14 +147,6 @@ window.PROJECT_CONTENT = {
           "thumbnail": "https://i3.ytimg.com/vi/rK5AZd2pMiM/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=rK5AZd2pMiM",
           "description": "Connor MacLeod knows how to love. Heather proved that. So why do his relationships get so complicated after she's gone?\n\nAcross Highlander, Highlander II, and Highlander III, Connor finds himself in relationships shaped by secrecy, danger, grief, and some remarkably questionable decisions.\n\nLouise Marcus has her own mission before Connor enters her life. Alexandra Johnson looks exactly like a woman Connor loved centuries earlier. Sarah Barrington moves on without him. And Brenda Wyatt discovers that the man she's investigating has been hiding something almost impossible to believe.\n\nBut there's a difference between attraction, emotional intensity, and lasting love.\n\nWe're taking a closer look at what Highlander actually shows us about Connor's relationships, what the movies leave us to assume, and whether the man who stayed with Heather ever finds that kind of love again.\n\n**Which woman after Heather do you think Connor actually loved? Don't just give me the name. Give me the scene that convinced you.**\n\nSubscribe to The Corrupted Chronicle for Highlander lore, character analysis, and the questions hiding inside the Game.\n\nRights notice: Highlander, its characters, footage, music, trademarks, and related intellectual property belong to their respective copyright and trademark owners. The Corrupted Chronicle is an independent, fan-made commentary channel and is not affiliated with or endorsed by the franchise's rights holders. Excerpts appearing in this video are presented for criticism, commentary, analysis, research, and discussion.\n\n\n\n\n#Highlander #ConnorMacLeod #HighlanderLore`"
-        },
-        {
-          "videoId": "t6J_5Ks3ASY",
-          "title": "Duncan MacLeod Did Something His Enemy Never Expected",
-          "publishedAt": "2026-11-07T17:00:25+00:00",
-          "thumbnail": "https://i1.ytimg.com/vi/t6J_5Ks3ASY/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=t6J_5Ks3ASY",
-          "description": "In Highlander: Endgame, Duncan MacLeod faces Jin Ke, played by Donnie Yen, in a fight that reveals something important about the Immortals' code of honor.\n\nWhen Duncan gains the advantage, he makes a decision that could cost him his head.\n\nIt's a moment that raises a question about the entire Game: Is honor found in the weapon, the rules, or the person holding the sword?\n\nExplore the full story in Why Do Immortals Still Use Swords? on The Corrupted Chronicle.\n\n#Highlander #DuncanMacLeod #DonnieYen #HighlanderEndgame #Shorts"
         }
       ]
     },

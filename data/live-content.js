@@ -1,5 +1,5 @@
 window.LIVE_CONTENT = {
-  "updatedAt": "2026-12-10T06:50:48.502Z",
+  "updatedAt": "2026-12-11T00:06:46.358Z",
   "youtube": {
     "mypioneeringlife": {
       "channelId": "UC7CvHpvS7zA_7A03rMhh_3w",
@@ -16,11 +16,11 @@ window.LIVE_CONTENT = {
       "channelId": "UCCpOshmq6EogShwWHEjqXoA",
       "channelUrl": "https://www.youtube.com/@TheCorruptedChronicle",
       "latest": {
-        "videoId": "bmqLxHfDnio",
-        "title": "Who Wants to Wait Forever? | Highlander Reboot Release Update",
-        "publishedAt": "2026-12-10T02:47:12+00:00",
-        "url": "https://www.youtube.com/watch?v=bmqLxHfDnio",
-        "thumbnail": "https://i.ytimg.com/vi/bmqLxHfDnio/maxresdefault.jpg"
+        "videoId": "eM_s7Pcy6Sc",
+        "title": "Why Hugh Fitzcairn Treated Immortality Like an Adventure",
+        "publishedAt": "2026-12-10T23:00:19+00:00",
+        "url": "https://www.youtube.com/watch?v=eM_s7Pcy6Sc",
+        "thumbnail": "https://i.ytimg.com/vi/eM_s7Pcy6Sc/maxresdefault.jpg"
       }
     }
   },
