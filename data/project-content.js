@@ -1,5 +1,5 @@
 window.PROJECT_CONTENT = {
-  "updatedAt": "2026-12-16T08:02:38.100Z",
+  "updatedAt": "2026-12-16T18:55:22.915Z",
   "projects": {
     "mypioneeringlife": {
       "name": "My Pioneering Life",
@@ -101,6 +101,14 @@ window.PROJECT_CONTENT = {
       ],
       "videos": [
         {
+          "videoId": "m4lou_kCuwQ",
+          "title": "Gregory Widen's original screenplay has finally been adapted",
+          "publishedAt": "2026-12-16T18:46:59+00:00",
+          "thumbnail": "https://i2.ytimg.com/vi/m4lou_kCuwQ/hqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=m4lou_kCuwQ",
+          "description": ""
+        },
+        {
           "videoId": "eM_s7Pcy6Sc",
           "title": "Why Hugh Fitzcairn Was the Only Immortal Who Got It Right",
           "publishedAt": "2026-12-10T23:00:19+00:00",
@@ -139,14 +147,6 @@ window.PROJECT_CONTENT = {
           "thumbnail": "https://i3.ytimg.com/vi/VlPbMiW4E28/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=VlPbMiW4E28",
           "description": "Highlander's holy ground rule is one of the few rules even its most dangerous Immortals seem to respect. So why does Jacob Kell massacre the Immortals inside the Sanctuary in Highlander: Endgame without any apparent consequences?\n\nThe answer gets stranger when you compare the theatrical version with the producer's cut.\n\nIn this episode of The Corrupted Chronicle, we're examining what Highlander actually establishes about holy ground, from Connor's confrontation with the Kurgan and Darius's death to the legend of Pompeii, Kane's attack in Highlander III, and the Sanctuary massacre.\n\nThe question isn't whether Immortals believe the rule. They clearly do.\n\nThe question is what actually enforces it.\n\nAnd when one released version of Endgame calls the Sanctuary holy ground while another removes that designation, the distinction becomes a lot more important.\n\n**What do you think?** Is holy ground protected by a supernatural law with consequences we never fully see, or is it a taboo so deeply ingrained that Immortals treat it like a law?\n\nIf there's a scene that settles the question, I want to hear about it in the comments.\n\nSubscribe to The Corrupted Chronicle for more investigations into Highlander's lore, contradictions, characters, and unanswered questions.\n\n**Highlander sources discussed:**\n- Highlander (1986)\n- Highlander: The Series\n- Highlander III\n- Highlander: Endgame — theatrical version and producer's cut\n\nRights notice: Highlander, its characters, footage, music, trademarks, and related intellectual property belong to their respective copyright and trademark owners. The Corrupted Chronicle is an independent, fan-made commentary channel and is not affiliated with or endorsed by the franchise's rights holders. Excerpts appearing in this video are presented for criticism, commentary, analysis, research, and discussion.\n\n\n#Highlander #HighlanderEndgame #TheCorruptedChronicle"
-        },
-        {
-          "videoId": "rK5AZd2pMiM",
-          "title": "Was Heather Connor MacLeod’s Only True Love?",
-          "publishedAt": "2026-11-12T23:00:21+00:00",
-          "thumbnail": "https://i3.ytimg.com/vi/rK5AZd2pMiM/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=rK5AZd2pMiM",
-          "description": "Connor MacLeod knows how to love. Heather proved that. So why do his relationships get so complicated after she's gone?\n\nAcross Highlander, Highlander II, and Highlander III, Connor finds himself in relationships shaped by secrecy, danger, grief, and some remarkably questionable decisions.\n\nLouise Marcus has her own mission before Connor enters her life. Alexandra Johnson looks exactly like a woman Connor loved centuries earlier. Sarah Barrington moves on without him. And Brenda Wyatt discovers that the man she's investigating has been hiding something almost impossible to believe.\n\nBut there's a difference between attraction, emotional intensity, and lasting love.\n\nWe're taking a closer look at what Highlander actually shows us about Connor's relationships, what the movies leave us to assume, and whether the man who stayed with Heather ever finds that kind of love again.\n\n**Which woman after Heather do you think Connor actually loved? Don't just give me the name. Give me the scene that convinced you.**\n\nSubscribe to The Corrupted Chronicle for Highlander lore, character analysis, and the questions hiding inside the Game.\n\nRights notice: Highlander, its characters, footage, music, trademarks, and related intellectual property belong to their respective copyright and trademark owners. The Corrupted Chronicle is an independent, fan-made commentary channel and is not affiliated with or endorsed by the franchise's rights holders. Excerpts appearing in this video are presented for criticism, commentary, analysis, research, and discussion.\n\n\n\n\n#Highlander #ConnorMacLeod #HighlanderLore`"
         }
       ]
     },
