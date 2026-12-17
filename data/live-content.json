@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:43:57.847Z",
+  "updatedAt": "2026-12-17T23:36:54.890Z",
   "youtube": {
     "mypioneeringlife": {
       "channelId": "UC7CvHpvS7zA_7A03rMhh_3w",
@@ -16,19 +16,19 @@
       "channelId": "UCCpOshmq6EogShwWHEjqXoA",
       "channelUrl": "https://www.youtube.com/@TheCorruptedChronicle",
       "latest": {
-        "videoId": "eM_s7Pcy6Sc",
-        "title": "Why Hugh Fitzcairn Was the Only Immortal Who Got It Right",
-        "publishedAt": "2026-12-10T23:00:19+00:00",
-        "url": "https://www.youtube.com/watch?v=eM_s7Pcy6Sc",
-        "thumbnail": "https://i.ytimg.com/vi/eM_s7Pcy6Sc/maxresdefault.jpg"
+        "videoId": "oykc61mJYdI",
+        "title": "Highlander: What Happens After the Game Ends?",
+        "publishedAt": "2026-12-17T23:00:15+00:00",
+        "url": "https://www.youtube.com/watch?v=oykc61mJYdI",
+        "thumbnail": "https://i.ytimg.com/vi/oykc61mJYdI/maxresdefault.jpg"
       }
     }
   },
   "blog": {
-    "url": "https://mypioneeringlife.com/",
-    "title": "429 Too Many Requests",
-    "image": "",
-    "latestTitle": "429 Too Many Requests"
+    "url": "https://mypioneeringlife1.wordpress.com/",
+    "title": "My Pioneering Life",
+    "image": "https://mypioneeringlife1.wordpress.com/wp-content/uploads/2025/11/cropped-transparent.png?w=200",
+    "latestTitle": "My Pioneering Life"
   },
   "substack": {
     "url": "https://substack.com/@mypioneeringlife",
