@@ -1,5 +1,5 @@
 window.LIVE_CONTENT = {
-  "updatedAt": "2026-12-16T18:55:22.916Z",
+  "updatedAt": "2026-12-17T00:55:36.373Z",
   "youtube": {
     "mypioneeringlife": {
       "channelId": "UC7CvHpvS7zA_7A03rMhh_3w",
@@ -16,11 +16,11 @@ window.LIVE_CONTENT = {
       "channelId": "UCCpOshmq6EogShwWHEjqXoA",
       "channelUrl": "https://www.youtube.com/@TheCorruptedChronicle",
       "latest": {
-        "videoId": "m4lou_kCuwQ",
-        "title": "Gregory Widen's original screenplay has finally been adapted",
-        "publishedAt": "2026-12-16T18:46:59+00:00",
-        "url": "https://www.youtube.com/watch?v=m4lou_kCuwQ",
-        "thumbnail": "https://i.ytimg.com/vi/m4lou_kCuwQ/maxresdefault.jpg"
+        "videoId": "eM_s7Pcy6Sc",
+        "title": "Why Hugh Fitzcairn Was the Only Immortal Who Got It Right",
+        "publishedAt": "2026-12-10T23:00:19+00:00",
+        "url": "https://www.youtube.com/watch?v=eM_s7Pcy6Sc",
+        "thumbnail": "https://i.ytimg.com/vi/eM_s7Pcy6Sc/maxresdefault.jpg"
       }
     }
   },
