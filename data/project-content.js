@@ -1,5 +1,5 @@
 window.PROJECT_CONTENT = {
-  "updatedAt": "2026-12-18T17:42:06.109Z",
+  "updatedAt": "2026-12-18T21:56:26.711Z",
   "projects": {
     "mypioneeringlife": {
       "name": "My Pioneering Life",
@@ -102,7 +102,7 @@ window.PROJECT_CONTENT = {
       "videos": [
         {
           "videoId": "oykc61mJYdI",
-          "title": "Why Methos May Never Want to Win the Prize",
+          "title": "Highlander: What Happens After the Game Ends?",
           "publishedAt": "2026-12-17T23:00:15+00:00",
           "thumbnail": "https://i4.ytimg.com/vi/oykc61mJYdI/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=oykc61mJYdI",
