@@ -1,5 +1,5 @@
 window.PROJECT_CONTENT = {
-  "updatedAt": "2026-12-19T20:15:01.780Z",
+  "updatedAt": "2026-12-19T23:03:28.319Z",
   "projects": {
     "mypioneeringlife": {
       "name": "My Pioneering Life",
