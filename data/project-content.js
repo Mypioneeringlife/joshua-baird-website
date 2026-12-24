@@ -1,5 +1,5 @@
 window.PROJECT_CONTENT = {
-  "updatedAt": "2026-12-23T19:57:17.464Z",
+  "updatedAt": "2026-12-24T00:19:10.611Z",
   "projects": {
     "mypioneeringlife": {
       "name": "My Pioneering Life",
@@ -101,6 +101,14 @@ window.PROJECT_CONTENT = {
       ],
       "videos": [
         {
+          "videoId": "vrEM7ftCLYY",
+          "title": "The Joy of Highlander: Why do People Love it So Much??",
+          "publishedAt": "2026-12-23T23:00:21+00:00",
+          "thumbnail": "https://i3.ytimg.com/vi/vrEM7ftCLYY/hqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=vrEM7ftCLYY",
+          "description": "For forty years, Highlander has given us more than sword fights and immortality. It's given us friendships, adventures, laughter, unforgettable characters and a community that continues to thrive.\n\nToday, we're celebrating the joy of Highlander, the people who brought it to life, and the fans who have kept its spirit alive across generations.\n\nSo raise a glass, put on some Queen, and here's to Highlander.\n\nTo some day...\n\n**CHAPTERS**\n\n00:00 The Joy of Highlander\n00:48 In Good Company\n02:46 A Life of Adventure\n06:23 A Hundred Years\n09:13 Coming Home\n12:37 To Someday\n\n**HIGHLANDER SOURCE MATERIAL**\n\nHighlander (1986) — Director's Cut\n\nHighlander: The Series:\n- Prophecy\n- Revenge Is Sweet\n- The Ransom of Richard Redstone\n- Double Eagle\n- Vendetta\n- Duende\n- The Cross of St. Antoine\n- Till Death\n- Dramatic License\n- Reborn\n- Manhunt\n- Judgment Day\n- Indiscretions\n\nAdditional stock footage supplied by Pexels.\n\nHighlander characters, footage and associated intellectual property belong to their respective rights holders. This independent fan-produced video provides commentary and appreciation of the Highlander franchise.\n\n#Highlander #HighlanderTheSeries #TheCorruptedChronicle"
+        },
+        {
           "videoId": "oykc61mJYdI",
           "title": "Highlander: What Happens After the Game Ends?",
           "publishedAt": "2026-12-17T23:00:15+00:00",
@@ -139,14 +147,6 @@ window.PROJECT_CONTENT = {
           "thumbnail": "https://i1.ytimg.com/vi/HutQP5T3KHo/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=HutQP5T3KHo",
           "description": "Kenny has lived for nearly 800 years, but he still looks like a ten-year-old boy. People see someone who needs protection. Kenny has learned to turn that instinct against them.\n\nLooking at The Lamb and Reunion, we examine Kenny's history, his relationship with Amanda, and the way he manipulates Duncan, Richie, and those around him. Is he a victim of circumstances he never chose, a calculating predator, or something more complicated?\n\nSources / footage referenced:\n\nHighlander: The Series, Season 3, Episode 7, \"The Lamb\" (1994)\n\nHighlander: The Series, Season 4, Episode 6, \"Reunion\" (1995)\n\nChad et al. (2026), \"Puberty, not age, marks the start of adolescent brain structural remodeling.\" https://doi.org/10.1016/j.dcn.2026.101835\n\nWang et al. (2026), \"Childhood Maltreatment and Deviations From Normative Brain Structure.\" https://doi.org/10.1016/j.biopsych.2026.02.016\n\n\"Challenging the 25-year-old 'mature brain' mythology\" (2025). https://doi.org/10.1080/00952990.2025.2561982\n\nATTRIBUTION\n\n“Lightningstorm01.webm” — Creative Commons Attribution 2.5.\nhttps://commons.wikimedia.org/wiki/File:Lightningstorm01.webm\n\nLicense: https://creativecommons.org/licenses/by/2.5/\n\nRights notice: Highlander, its characters, footage, music, trademarks, and related intellectual property belong to their respective copyright and trademark owners. The Corrupted Chronicle is an independent, fan-made commentary channel and is not affiliated with or endorsed by the franchise's rights holders. Excerpts appearing in this video are presented for criticism, commentary, analysis, research, and discussion.\n\n#Highlander #Kenny #TheCorruptedChronicle"
-        },
-        {
-          "videoId": "VlPbMiW4E28",
-          "title": "Highlander's Holy Ground Rule Has a Serious Problem",
-          "publishedAt": "2026-11-19T23:00:21+00:00",
-          "thumbnail": "https://i3.ytimg.com/vi/VlPbMiW4E28/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=VlPbMiW4E28",
-          "description": "Highlander's holy ground rule is one of the few rules even its most dangerous Immortals seem to respect. So why does Jacob Kell massacre the Immortals inside the Sanctuary in Highlander: Endgame without any apparent consequences?\n\nThe answer gets stranger when you compare the theatrical version with the producer's cut.\n\nIn this episode of The Corrupted Chronicle, we're examining what Highlander actually establishes about holy ground, from Connor's confrontation with the Kurgan and Darius's death to the legend of Pompeii, Kane's attack in Highlander III, and the Sanctuary massacre.\n\nThe question isn't whether Immortals believe the rule. They clearly do.\n\nThe question is what actually enforces it.\n\nAnd when one released version of Endgame calls the Sanctuary holy ground while another removes that designation, the distinction becomes a lot more important.\n\n**What do you think?** Is holy ground protected by a supernatural law with consequences we never fully see, or is it a taboo so deeply ingrained that Immortals treat it like a law?\n\nIf there's a scene that settles the question, I want to hear about it in the comments.\n\nSubscribe to The Corrupted Chronicle for more investigations into Highlander's lore, contradictions, characters, and unanswered questions.\n\n**Highlander sources discussed:**\n- Highlander (1986)\n- Highlander: The Series\n- Highlander III\n- Highlander: Endgame — theatrical version and producer's cut\n\nRights notice: Highlander, its characters, footage, music, trademarks, and related intellectual property belong to their respective copyright and trademark owners. The Corrupted Chronicle is an independent, fan-made commentary channel and is not affiliated with or endorsed by the franchise's rights holders. Excerpts appearing in this video are presented for criticism, commentary, analysis, research, and discussion.\n\n\n#Highlander #HighlanderEndgame #TheCorruptedChronicle"
         }
       ]
     },
