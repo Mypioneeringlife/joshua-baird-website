@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:19:41.931Z",
+  "updatedAt": "2026-12-31T02:38:50.459Z",
   "projects": {
     "mypioneeringlife": {
       "name": "My Pioneering Life",
@@ -26,6 +26,14 @@
         "Learning by doing"
       ],
       "videos": [
+        {
+          "videoId": "IIAbeQrdK64",
+          "title": "2027 Is the Year I Say Yes",
+          "publishedAt": "2026-12-30T23:00:16+00:00",
+          "thumbnail": "https://i2.ytimg.com/vi/IIAbeQrdK64/hqdefault.jpg",
+          "url": "https://www.youtube.com/watch?v=IIAbeQrdK64",
+          "description": "Someday isn't a day on the calendar.\n\nI've spent a lot of time thinking about the experiences I've missed because it was easier to say no. In 2027, I want to change that.\n\nI want to spend more time making memories with my family, exploring new opportunities, investing in my community, learning new things, and trusting God through the uncertainty.\n\nThat doesn't mean abandoning my responsibilities or compromising my convictions. It means being more willing to experience life.\n\nI'd rather reach next December with a collection of stories than a collection of excuses.\n\nWhat have you been saying no to that you might finally say yes to in 2027?\n\nCHAPTERS\n\n00:00 – The year of yes\n00:59 – Why I keep saying no\n01:34 – Lessons from my garden\n02:12 – Making memories with my family\n02:42 – Community, creativity and learning\n03:26 – Trusting God\n03:44 – Knowing when to say no\n04:14 – Experiences over possessions\n04:30 – Accepting failure\n05:38 – Stories, not excuses\n06:06 – I'm not pretending to be perfect\n07:09 – A new direction for this channel\n\n#YearOfYes #2027Goals #IntentionalLiving"
+        },
         {
           "videoId": "V7CfacFVpmE",
           "title": "A question for moms and dads",
@@ -65,14 +73,6 @@
           "thumbnail": "https://i2.ytimg.com/vi/yeQqfnMWQ40/hqdefault.jpg",
           "url": "https://www.youtube.com/watch?v=yeQqfnMWQ40",
           "description": "This video shows how to make bread using whey instead of water, which helps with browning and flavor. It's an easy bread recipe that results in delicious homemade bread. This is a great example of home cooking that uses simple ingredients to create something special."
-        },
-        {
-          "videoId": "Hgr7RGZ5AIw",
-          "title": "He refused to lose a single drop of soup #homesteading #parenting #shorts",
-          "publishedAt": "2026-06-08T01:00:32+00:00",
-          "thumbnail": "https://i1.ytimg.com/vi/Hgr7RGZ5AIw/hqdefault.jpg",
-          "url": "https://www.youtube.com/watch?v=Hgr7RGZ5AIw",
-          "description": "Welcome to My Pioneering Life! I’m Josh, and here I share modern pioneer skills—gardening, homesteading, and cooking from scratch—to give my family a little grace and pass these traditions forward.  \n\nSubscribe to follow along\nWatch my full playlist of recipes and preservation tips: https://www.youtube.com/watch?v=BYkivjOKGbQ&list=PLxGG1ARikuTYRMQRe1RVkVvmHLXEDhnfp\n\nOn this channel you’ll find:  \n• Food preservation (canning, fermenting, pickling, freezing)  \n• Gardening tips for small spaces and backyard abundance  \n• Honest, from-scratch cooking for family meals  \n• Pioneer skills adapted for modern life  \n\nStick around if you love self-sufficiency, old skills with a modern twist, and family-centered homesteading.  \n\nhomesteading skills | gardening zone 8B | food preservation | pioneer cooking | modern homestead | fermentation recipes | backyard garden tips | simple family meals"
         }
       ]
     },
