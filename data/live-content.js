@@ -1,5 +1,5 @@
 window.LIVE_CONTENT = {
-  "updatedAt": "2027-01-01T16:41:22.927Z",
+  "updatedAt": "2027-01-01T22:43:21.263Z",
   "youtube": {
     "mypioneeringlife": {
       "channelId": "UC7CvHpvS7zA_7A03rMhh_3w",
