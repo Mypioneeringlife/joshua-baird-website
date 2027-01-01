@@ -1,15 +1,15 @@
 window.LIVE_CONTENT = {
-  "updatedAt": "2026-12-31T18:42:26.281Z",
+  "updatedAt": "2027-01-01T00:30:02.962Z",
   "youtube": {
     "mypioneeringlife": {
       "channelId": "UC7CvHpvS7zA_7A03rMhh_3w",
       "channelUrl": "https://www.youtube.com/@mypioneeringlife",
       "latest": {
-        "videoId": "IIAbeQrdK64",
-        "title": "2027 Is the Year I Say Yes",
-        "publishedAt": "2026-12-30T23:00:16+00:00",
-        "url": "https://www.youtube.com/watch?v=IIAbeQrdK64",
-        "thumbnail": "https://i.ytimg.com/vi/IIAbeQrdK64/maxresdefault.jpg"
+        "videoId": "KhPcGvv_znU",
+        "title": "I checked my 2020 bug out bag... and it’s a mess",
+        "publishedAt": "2026-12-31T23:00:27+00:00",
+        "url": "https://www.youtube.com/watch?v=KhPcGvv_znU",
+        "thumbnail": "https://i.ytimg.com/vi/KhPcGvv_znU/maxresdefault.jpg"
       }
     },
     "corruptedchronicle": {
